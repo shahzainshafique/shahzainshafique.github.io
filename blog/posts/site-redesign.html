@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A coat of paint, no build step — Shazain</title>
+<meta name="description" content="Redesigned the site: dark mode, card-style hover states, pill nav. Still plain HTML and CSS, still one git push to deploy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="../../index.html" class="site-title">Shazain</a>
+    <nav class="site-nav">
+      <a href="../../index.html">home</a>
+      <a href="../index.html" aria-current="page">blog</a>
+      <a href="../../index.html#projects">projects</a>
+      <a href="../../index.html#contact">contact</a>
+    </nav>
+  </div>
+</header>
+
+<article class="post">
+  <div class="wrap">
+    <p class="post-eyebrow">02 · 2026</p>
+    <h1>A coat of paint, no build step</h1>
+
+    <div class="content">
+      <p>The site was plain HTML and one CSS file with no build step: edit, commit, push, live in a minute. That part wasn't broken, so it stayed. What needed work was the look — flat colors, no dark mode, list rows that didn't feel clickable.</p>
+
+      <p>I was tempted to reach for a framework to "modernize" it. Didn't. A three-page personal site with no state and no data fetching doesn't need React, a router, or a build pipeline — it needs better CSS.</p>
+
+      <h2>What actually changed</h2>
+      <ul>
+        <li>Dark mode via <code>prefers-color-scheme</code>, no toggle, no JS, no stored preference to get stale.</li>
+        <li>Post and project rows now feel like cards on hover — background, radius, a soft shadow — instead of a flat list.</li>
+        <li>The nav and hero links became pill-shaped, with a sticky, blurred header.</li>
+        <li>Bigger type scale on the hero, tighter letter-spacing, a bit more breathing room between sections.</li>
+      </ul>
+
+      <h2>Why it stayed static</h2>
+      <p>Every line of this redesign is CSS. Same three HTML files, same <code>git push</code> to deploy, same zero dependencies. The lazy option and the correct option were the same option this time.</p>
+    </div>
+
+    <div class="post-nav">
+      <a href="../index.html">← back to all posts</a>
+    </div>
+  </div>
+</article>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Shazain</span>
+    <span>built with html, hosted on github pages</span>
+  </div>
+</footer>
+
+</body>
+</html>
